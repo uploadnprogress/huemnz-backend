@@ -12,7 +12,7 @@ internal_features = "allow"
 [dependencies]
 codec = { package = "parity-scale-codec", version = "3.6.1", default-features = false, features = ["derive"] }
 scale-info = { version = "2.11.1", default-features = false, features = ["derive", "serde"] }
-serde_json = { version = "1.0.114", default-features = false, features = ["alloc"] }
+serde_json = { version = "1.0.149", default-features = false, features = ["alloc"] }
 
 # --- HueMn Custom Pallets ---
 pallet-huemn-pov = { path = "../pallets/huemn-pov", default-features = false }

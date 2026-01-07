@@ -22,10 +22,10 @@ homepage = "https://huemn.life"
 clap = { version = "4.5.1", features = ["derive"] }
 futures = "0.3.30"
 serde = { version = "1.0.197", features = ["derive"] }
-serde_json = { version = "1.0.114" }
+serde_json = { version = "1.0.149" }
 codec = { package = "parity-scale-codec", version = "3.6.1", default-features = false, features = ["derive"] }
 scale-info = { version = "2.11.1", default-features = false, features = ["derive", "serde"] }
-log = "0.4.21"
+log = "0.4.29"
 tokio = { version = "1.36.0", features = ["macros", "rt-multi-thread"] }
 
 # RPC Dependencies (Including the missing system RPC)
